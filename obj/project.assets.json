@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\mateu\\Desktop\\SENAI\\Atividade\\Atividade.csproj",
+      "projectUniqueName": "C:\\Users\\mateu\\Desktop\\Atividade\\Atividade.csproj",
       "projectName": "Atividade",
-      "projectPath": "C:\\Users\\mateu\\Desktop\\SENAI\\Atividade\\Atividade.csproj",
+      "projectPath": "C:\\Users\\mateu\\Desktop\\Atividade\\Atividade.csproj",
       "packagesPath": "C:\\Users\\mateu\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\mateu\\Desktop\\SENAI\\Atividade\\obj\\",
+      "outputPath": "C:\\Users\\mateu\\Desktop\\Atividade\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\mateu\\AppData\\Roaming\\NuGet\\NuGet.Config"
